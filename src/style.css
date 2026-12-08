@@ -1,10 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-sans: 'DM Sans', sans-serif;
-  --font-display: 'DM Serif Display', Georgia, serif;
 }
 
 html, body, #root { min-height: 100%; }
@@ -14,9 +13,8 @@ button:disabled { cursor: not-allowed; }
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #c5a73c; outline-offset: 3px; }
 
 @layer components {
-  .eyebrow { @apply text-[10px] font-bold text-stone-400 dark:text-stone-500; }
   .icon-button { @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-md text-stone-400 transition-colors hover:bg-stone-200 hover:text-stone-700 dark:hover:bg-stone-700 dark:hover:text-stone-100; }
   .note-link { @apply mb-1 block rounded-md border border-transparent px-3 py-3 transition-colors hover:bg-stone-200/60 dark:hover:bg-stone-700/60; }
-  .note-link-active { @apply border-[#e9daa0] bg-[#fbf3d4] hover:bg-[#fbf3d4] dark:border-[#695c37] dark:bg-[#4b432c] dark:hover:bg-[#4b432c]; }
-  .topbar { @apply flex h-[73px] shrink-0 items-center border-b border-stone-100 px-7 dark:border-stone-700 sm:px-10; }
+  .note-link-active { @apply border-amber-200 bg-amber-100 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950 dark:hover:bg-amber-950; }
+  .topbar { @apply flex h-16 shrink-0 items-center border-b border-stone-200 px-6 dark:border-stone-700; }
 }

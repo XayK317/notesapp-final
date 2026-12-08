@@ -37,7 +37,7 @@ function Layout() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-stone-800 dark:bg-[#1d1d1c] dark:text-stone-100 md:h-screen md:flex-row md:overflow-hidden">
-      <aside className="flex w-full shrink-0 flex-col border-b border-stone-200 bg-[#f7f7f5] dark:border-stone-700 dark:bg-[#272725] md:w-[320px] md:border-r md:border-b-0">
+      <aside className="flex w-full shrink-0 flex-col border-b border-stone-200 bg-[#f7f7f5] dark:border-stone-700 dark:bg-[#272725] md:w-[320px] md:overflow-y-auto md:border-r md:border-b-0">
         <div className="px-6 pt-7 pb-5">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center gap-2.5" aria-label="Notes home">
@@ -74,7 +74,7 @@ function Layout() {
           <div className="mt-4 flex items-center gap-2 px-1 text-[11px] font-medium text-stone-400"><span className="h-1.5 w-1.5 rounded-full bg-[#81a789]" /> Stored on this device</div>
         </div>
       </aside>
-      <main className="flex min-h-[500px] min-w-0 flex-1 flex-col md:min-h-0"><Outlet /></main>
+      <main className="flex min-h-[500px] min-w-0 flex-1 flex-col md:min-h-0 md:overflow-y-auto"><Outlet /></main>
     </div>
   )
 }
